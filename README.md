@@ -83,6 +83,7 @@
             <li>Task 4: Remove Selected City from a Dropdown List</li>
             <li>Task 5: Dynamically Change CSS Properties Using JavaScript</li>
             <li>Task 6: Select Radio Button Using a Dropdown List</li>
+            <li>Task 7: Add Countries to a Dropdown List</li>
         </ul>
     </li>    
 </ul>    
