@@ -8,6 +8,7 @@ button.addEventListener("click", function(){
     let target = link.getAttribute("target");
     let rel = link.getAttribute("rel");
 
+    // Change in the inner HTML to add the table in the page
     result.innerHTML = `
         <table border="1" cellpadding="10">
 
