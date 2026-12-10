@@ -87,4 +87,11 @@
             <li>Task 8: Counter with Increment and Decrement</li>
         </ul>
     </li>    
+     <li>
+        <strong>Promises in JavaScript</strong>
+        <ul>
+            <li>Task 1: Coffee Order Example with promise using(then / catch and async / await and try / catch / finally)</li>
+            <li>Task 2: ATM withdrawal with promise chaining using (then / catch only)</li>
+        </ul>
+    </li>    
 </ul>    

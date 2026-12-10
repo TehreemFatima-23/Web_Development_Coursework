@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1 - Coffee Promise</title>
+
+<body>
+    <h2>Promise Understanding using Coffee Example(.then(), .catch())</h2>
+
+<script>
+
+const menu = ["Latte", "Espresso", "Cappuccino"];
+
+const orderCoffee = (type) => new Promise((resolve, reject) => {
+
+    console.log("Order received: " + type);
+
+    setTimeout(() => {
+
+        if (menu.includes(type)) {
+            resolve(type + " is ready");
+        }
+        else {
+            reject(new Error(type + " is not on the menu"));
+        }
+
+    }, 2000);
+
+});
+
+const p = orderCoffee("Tea");
+
+console.log(p);
+
+p.then(msg => console.log(msg))
+ .catch(err => console.log(err.message))
+ .finally(() => {
+    console.log("Thank you for visiting");
+    console.log(p);
+ });
+
+console.log("End of program reached.");
+
+</script>
+
+</body>
+</html>
