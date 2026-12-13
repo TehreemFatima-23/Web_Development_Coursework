@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Promise</title>
+</head>
+<body>
+    <h2>ATM Promise Task</h2>
+
+<script>
+
+// Create atleast 3 accounts
+const accounts = [
+    {
+        cardNo: "1111",
+        name: "Ali",
+        pin: "1234",
+        balance: 25000,
+        blocked: false
+    },
+    {
+        cardNo: "8484",
+        name: "Hamna",
+        pin: "5678",
+        balance: 20000,
+        blocked: false
+    },
+    {
+        cardNo: "9124",
+        name: "Amna",
+        pin: "9876",
+        balance: 12000,
+        blocked: true
+    }
+];
+
+
+// Insert Card function
+function insertCard(cardNo) {
+
+    return new Promise((resolve, reject) => {
+
+        setTimeout(() => {
+
+            const account = accounts.find(acc => acc.cardNo === cardNo);
+
+            if (!account) {
+                reject(new Error("Card not recognized"));
+            }
+            else if (account.blocked) {
+                reject(new Error("Card is blocked"));
+            }
+            else {
+                resolve(account);
+            }
+
+        }, 1000);
+
+    });
+}
+
+
+// Verify PIN function
+function verifyPin(account, pin) {
+
+    return new Promise((resolve, reject) => {
+
+        setTimeout(() => {
+
+            if (account.pin !== pin) {
+                reject(new Error("Wrong PIN"));
+            }
+            else {
+                resolve(account);
+            }
+
+        }, 1000);
+
+    });
+}
+
+
+// Withdraw Money function
+function withdraw(account, amount) {
+
+    return new Promise((resolve, reject) => {
+
+        setTimeout(() => {
+
+            if (amount % 500 !== 0) {
+                reject(new Error("Amount must be a multiple of 500"));
+            }
+            else if (amount > account.balance) {
+                reject(new Error("Insufficient balance"));
+            }
+            else if (amount <= 0) {
+                reject(new Error("Invalid withdrawal amount"));
+            }
+            else {
+                account.balance = account.balance - amount;
+                resolve(account);
+            }
+
+        }, 1000);
+
+    });
+}
+
+
+// Print Receipt function
+function printReceipt(account, amount) {
+
+    return new Promise((resolve) => {
+
+        setTimeout(() => {
+
+            resolve(
+                "Name: " + account.name +
+                "\nWithdrawn Amount: " + amount +
+                "\nRemaining Balance: " + account.balance
+            );
+
+        }, 1000);
+
+    });
+}
+
+
+// Promise Chaining
+insertCard("8484")
+    .then(function(account) {
+        return verifyPin(account, "5678");
+    })
+    .then(function(account) {
+        return withdraw(account, 5000);
+    })
+    .then(function(account) {
+        return printReceipt(account, 5000);
+    })
+    .then(function(receipt) {
+        console.log(receipt);
+    })
+    .catch(function(err) {
+        console.log("Transaction failed:", err.message);
+    })
+    .finally(function() {
+        console.log("Please take your card");
+    });
+
+// Without return, the next .then() won't wait for the Promise and execute,
+// and it may receive undefined instead of the expected result.
+
+</script>
+  
+</body>
+</html>
