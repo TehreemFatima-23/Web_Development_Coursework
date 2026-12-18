@@ -92,6 +92,7 @@
         <ul>
             <li>Task 1: Coffee Order Example with promise using(then / catch and async / await and try / catch / finally)</li>
             <li>Task 2: ATM withdrawal with promise chaining using (then / catch only)</li>
+            <li>Task 3: ATM security, PIN retry and card blocking (still then / catch only)</li>
         </ul>
     </li>    
 </ul>    
