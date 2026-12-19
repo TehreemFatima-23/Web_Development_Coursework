@@ -85,6 +85,7 @@
             <li>Task 6: Select Radio Button Using a Dropdown List</li>
             <li>Task 7: Add Countries to a Dropdown List</li>
             <li>Task 8: Counter with Increment and Decrement</li>
+            <li>Task 9: Change Paragraph Background Color on Mouse Enter and Leave</li>
         </ul>
     </li>    
      <li>
