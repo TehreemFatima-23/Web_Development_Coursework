@@ -95,5 +95,9 @@
             <li>Task 2: ATM withdrawal with promise chaining using (then / catch only)</li>
             <li>Task 3: ATM security, PIN retry and card blocking (still then / catch only)</li>
         </ul>
-    </li>    
+    </li>
+    <li>
+        <strong>Mini Project: Address Book Application Using Node.js, Express.js, EJS and JSON (CRUD Operations)</strong>
+    </li>       
 </ul>    
+
