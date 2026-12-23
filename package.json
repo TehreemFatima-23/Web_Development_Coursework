@@ -1,0 +1,21 @@
+{
+  "name": "web_development_coursework",
+  "version": "1.0.0",
+  "description": "<h1>Web Development Coursework</h1>\r <p>Semester lab tasks, assignments, and projects covering HTML, CSS, and JavaScript.</p>\r <h2>Tools Used</h2>\r <ul>\r     <li><strong>Languages:</strong> <code>HTML, CSS and JavaScript</code></li>\r     <li><strong>Editor:</strong> <code>Visual Studio Code</code></li>\r </ul>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TehreemFatima-23/Web_Development_Coursework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TehreemFatima-23/Web_Development_Coursework/issues"
+  },
+  "homepage": "https://github.com/TehreemFatima-23/Web_Development_Coursework#readme"
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Ali",
+        "gender": "Male",
+        "email": "ali@gmail.com",
+        "city": "Lahore",
+        "phone": "03001234567"
+    },
+    {
+        "id": 2,
+        "name": "Sara",
+        "gender": "Female",
+        "email": "sara@gmail.com",
+        "city": "Karachi",
+        "phone": "03111234567"
+    },
+    {
+        "id": 4,
+        "name": "Tehreem Fatima",
+        "gender": "Female",
+        "email": "exampleMail@gmail.com",
+        "city": "Lahore",
+        "phone": "0300 1213141"
+    }
+]
